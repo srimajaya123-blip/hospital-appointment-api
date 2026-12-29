@@ -140,3 +140,6 @@ Srimathi Vijayakumar
 B.Tech CSE Applied AI – Kalvium
 
 LU 2.5 – CRUD Assignment
+
+## Assignment Submission
+LU 2.5 – Hospital Appointment API CRUD Assignment.
